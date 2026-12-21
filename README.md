@@ -7,13 +7,13 @@
 
 <!-- ANIMATED NEON HEADER -->
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:080808,40:450000,70:990000,100:080808&height=220&section=header&text=SATHISH%20KUMAR S&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=COMPUTER%20SCIENCE%20ENGINEER%20%7C%20FULL%20STACK%20DEVELOPER&descSize=15&descAlignY=62&animation=fadeIn" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:080808,40:450000,70:990000,100:080808&height=220&section=header&text=SATHISH%20KUMAR&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=COMPUTER%20SCIENCE%20ENGINEER%20%7C%20FULL%20STACK%20DEVELOPER&descSize=15&descAlignY=62&animation=fadeIn" />
 
 <br/>
 
 <!-- ANIMATED TYPING -->
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=21&duration=2500&pause=1000&color=FF4444&center=true&vCenter=true&width=750&lines=Hi+there!+I'm+Sathish+Kumar S+%F0%9F%91%8B;Aspiring+Software+Engineer;Computer+Science+Engineering+Student;Full+Stack+Web+Developer;Building+Real+World+Applications;Always+Learning+New+Technologies" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=21&duration=2500&pause=1000&color=FF4444&center=true&vCenter=true&width=750&lines=Hi+there!+I'm+Sathish+Kumar+%F0%9F%91%8B;Aspiring+Software+Engineer;Computer+Science+Engineering+Student;Full+Stack+Web+Developer;Building+Real+World+Applications;Always+Learning+New+Technologies" />
 
 <br/><br/>
 
