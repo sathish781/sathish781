@@ -1,14 +1,3 @@
-<div align="center">
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:1e1b4b,100:312e81&height=200&section=header&text=SATHISH%20KUMAR&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Aspiring%20Software%20Engineer&descAlignY=58&animation=fadeIn" />
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Computer+Science+Engineering+Student;Full+Stack+Developer;Building+Real+World+Projects;Learning+%7C+Building+%7C+Growing" />
-
-</div>
-
-
-
-
 <h1 align="center">Hi 👋, I'm Sathish Kumar</h1>
 
 <h3 align="center">Aspiring Software Engineer | Full Stack Developer</h3>
@@ -41,39 +30,6 @@
 ---
 
 ## 🛠️ Technical Skills
----
-
-## ⚡ Tech Stack
-
-### Programming Languages
-
-<p>
-<img src="https://skillicons.dev/icons?i=c,java,python,javascript&theme=dark" />
-</p>
-
-### Frontend Development
-
-<p>
-<img src="https://skillicons.dev/icons?i=html,css,react&theme=dark" />
-</p>
-
-### Backend Development
-
-<p>
-<img src="https://skillicons.dev/icons?i=nodejs,express,flask&theme=dark" />
-</p>
-
-### Database
-
-<p>
-<img src="https://skillicons.dev/icons?i=mongodb,mysql,sqlite&theme=dark" />
-</p>
-
-### Development Tools
-
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postman&theme=dark" />
-</p>
 
 ### Programming Languages
 <p>
@@ -121,7 +77,7 @@ A web application for hostel room browsing and booking management.
 
 ---
 
-## 🏆 Certifications
+## 📜 Certifications
 
 - NPTEL – Programming in Java
 - NPTEL – React.js
@@ -129,38 +85,6 @@ A web application for hostel room browsing and booking management.
 - SkillUp – MongoDB
 
 ---
-
-## 🤝 Connect With Me
-
-<p align="center">
-
-<a href="https://github.com/sathish781">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-<a href="https://www.linkedin.com/in/sathish-kumar-s-121522400">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-</p>
-
-<h3 align="center">
-✨ Code. Create. Innovate. Repeat. ✨
-</h3>
-
-## 📊 GitHub Analytics
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=sathish781&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" />
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sathish781&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" />
-
-<br/>
-
-<img width="65%" src="https://github-readme-streak-stats.herokuapp.com/?user=sathish781&theme=tokyonight&hide_border=true&background=0D1117" />
-
-</div>
 
 ## 📊 GitHub Statistics
 
